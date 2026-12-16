@@ -1,1 +1,1 @@
-# Class-program
+# class-programs
